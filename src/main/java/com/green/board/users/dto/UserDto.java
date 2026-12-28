@@ -7,16 +7,20 @@ public class UserDto {
 	private  String  username;
 	private  String  email;
 	private  int     upoint;
+	private  String  userlevel; // 새싹회원, 나무회원, ...
 	private  String	 regdate;
 	
 	// Constructor
 	public UserDto() {}
-	public UserDto(String userid, String passwd, String username, String email, int upoint, String regdate) {
+	public UserDto(String userid, String passwd, String username, 
+			String email, int upoint, String userlevel,
+			String regdate) {
 		this.userid = userid;
 		this.passwd = passwd;
 		this.username = username;
 		this.email = email;
 		this.upoint = upoint;
+		this.userlevel = userlevel;
 		this.regdate = regdate;
 	}
 	
@@ -51,6 +55,12 @@ public class UserDto {
 	public void setUpoint(int upoint) {
 		this.upoint = upoint;
 	}
+	public String getUserlevel() {
+		return userlevel;
+	}
+	public void setUserlevel(String userlevel) {
+		this.userlevel = userlevel;
+	}
 	public String getRegdate() {
 		return regdate;
 	}
@@ -58,13 +68,13 @@ public class UserDto {
 		this.regdate = regdate;
 	}
 	
-	// tostring
+	// toString()
 	@Override
 	public String toString() {
 		return "UserDto [userid=" + userid + ", passwd=" + passwd + ", username=" + username + ", email=" + email
-				+ ", upoint=" + upoint + ", regdate=" + regdate + "]";
-	}	
-	
+				+ ", upoint=" + upoint + ", userlevel=" + userlevel + ", regdate=" + regdate + "]";
+	}
+			
 }
 
 

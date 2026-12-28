@@ -12,5 +12,11 @@ public interface UserMapper {
 	void insertUser(UserDto userDto);
 
 	List<UserDto> getUserList();
+
+	void deleteUser(UserDto userDto);
+
+	UserDto getUser(UserDto userDto);
+
+	void updateUser(UserDto userDto);
 	
 }

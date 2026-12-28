@@ -81,6 +81,31 @@
       </table>  
     </form>
   </main>
+  
+  <script>
+    // 날짜롤 조회 출력 - 페이지가 시작될때
+    const  regdateEl    =  document.querySelector('#regdate')
+    regdateEl.innerHTML =  (new Date()).toLocaleString(); 
+    
+    // client validation
+    // 아이디가 없는가
+    // 비밀번호1이 없는가
+    // 비밀번호2이 없는가
+    // 비밀번호가 일치해야 db에 저장가능
+    // 이름이 없는가?
+    // - form action 이 발생할때( submit 이벤트가 발생될때) 
+    const   formEl      =  document.querySelector('form')
+    formEl.addEventListener('submit', function(e) {
+    	const  pwd1El  =  document.querySelector('#pwd1')
+    	const  pwd2El  =  document.querySelector('#pwd2')
+    	if(  pwd1El.value.trim() != pwd2El.value.trim() ) {
+    		e.preventDefault()
+    		alert('비밀번호가 일치하지 않습니다')
+    	}
+    })
+  
+  </script>
+  
 </body>
 </html>
 
