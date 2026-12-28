@@ -6,16 +6,25 @@ import org.springframework.web.bind.annotation.ResponseBody;
 
 @Controller
 public class HomeController {
+	
+	// http://localhost:8080/
 	@RequestMapping("/")
-	public String HOME() {
-		return "home";
+	public  String   home() {
+		return "home";   // "/WEB-INF/views/home.jsp"
 	}
 	
 	// http://localhost:8080/test
 	@RequestMapping("/test")
-	@ResponseBody
-	public String test() {
-		return "<h2>hello</h2>";
+	@ResponseBody              //  html 을 출력할때 추가
+	public  String   test() {
+		return "<h2>hello</h2>"; 
 	}
 	
+	
 }
+
+
+
+
+
+

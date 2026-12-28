@@ -4,20 +4,27 @@
 <html>
 <head>
 <meta charset="UTF-8">
-
 <title>Insert title here</title>
-<link href="/css/common.css" rel="stylesheet">
 
+<link href="/css/common.css" rel="stylesheet" />
 </head>
 <body>
-   <main>
+  
+  <main>
    <h2>Home</h2>
    <a href="/test">test</a><br>
    
    <a href="/Menus/List">메뉴 목록</a><br>
    <a href="/Menus/WriteForm">메뉴 추가</a><br>
    <a href="/Menus/WriteForm2">메뉴 추가2</a><br>
+   <br>
    
-   </main>
+   <a href="/Users/List">사용자 목록</a><br>
+   <a href="/Users/WriteForm">사용자 추가</a><br>
+  </main>
+   
 </body>
 </html>
+
+
+
