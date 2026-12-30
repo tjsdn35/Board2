@@ -21,6 +21,15 @@
    
    <a href="/Users/List">사용자 목록</a><br>
    <a href="/Users/WriteForm">사용자 추가</a><br>
+   <br>
+   
+   <a href="/dupIdCheck/admin">admin  아이디 중복체크</a><br>
+   <a href="/dupIdCheck/sky777">sky777 아이디 중복체크</a><br>
+   <br>
+   
+   <a href="/dupIdCheck2/admin">admin  아이디 중복체크2</a><br>
+   <a href="/dupIdCheck2/sky777">sky777 아이디 중복체크2</a><br>
+   <br>
   </main>
    
 </body>
